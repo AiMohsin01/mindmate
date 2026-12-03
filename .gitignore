@@ -1,10 +1,7 @@
-﻿# Secrets - Google service account key
+﻿# Secrets - Google service account key (never publish)
 config/*.json
 
-# Database dump with user data (schema is in sql/schema.sql)
+# Database dump with real user data (schema is in sql/schema.sql)
 sql/mindmate.sql
 
-# Dependencies
-vendor/
-venv/
 __pycache__/
